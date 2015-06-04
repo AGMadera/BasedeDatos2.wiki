@@ -1,5 +1,6 @@
 Llenar el campo nombre con 5 caracteres aleatorios.
-
+<pre>
+<code>
 DECLARE
 
 MI_SUELDO FLOAT;
@@ -19,3 +20,5 @@ MI_SUELDO:=100;
 END;
 
 /
+</pre>
+</code>
