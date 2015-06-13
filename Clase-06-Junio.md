@@ -1,3 +1,4 @@
+<pre>
 <code>
 CREATE TABLE DIRECCION(
 ID_DIRECCION INTEGER,
@@ -49,3 +50,4 @@ guardar_bueno_malo('poncho', valor,'agm@algo.com')
 end
 /
 </code>
+</pre>
