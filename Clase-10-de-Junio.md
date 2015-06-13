@@ -1,7 +1,8 @@
 //////////////////CLASE 10 DE JUNIO
 
 ///////////////////////////
-
+<pre>
+<code>
 CREATE TABLE USUARIO1 (ID_USUARIO1 INTEGER,
  NOMBRE VARCHAR2(120),
  EMAIL VARCHAR2(90), SUELDO_BASE FLOAT,
@@ -61,3 +62,5 @@ BEGIN
  END LOOP;
 END;
 /
+</pre>
+</code>
