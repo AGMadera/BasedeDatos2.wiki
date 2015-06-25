@@ -1,8 +1,6 @@
 Ejercicio: Crear una vista donde se muestra el nombre de la aerolínea, los aviones que tiene y los asientos de los aviones.
-
 <pre>
 </code>
-
 CREATE TABLE AEROLINEA (ID_AEROLINEA INTEGER,
  NOMBRE VARCHAR2(120),
 CONSTRAINT ID_AEROLINEA_PK PRIMARY KEY(ID_AEROLINEA));
@@ -115,8 +113,6 @@ DBMS_OUTPUT.PUT_LINE('AEROLINEA: '|| REC_REGISTRO.NOMBRE ||'  EL NUMERO DE ASIEN
 END LOOP;
 END;
 /
-
-
 </pre>
 </code>
 
