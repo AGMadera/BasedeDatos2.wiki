@@ -136,5 +136,28 @@ END;
 </CODE>
 
 Ejercicio #3:
-Generar un procedimiento que se llame <pre><code>comprar boleto</pre></code>, que reciba como argumentos el numero de boletos a comprar.
-En la logica del procedimiento, deberá descontar de los asientos, el numero de boletos pasados como argumento (sobre la tabla avion). Si la diferencia es menor que cero debe lanzarse una excepcion que diga "Lo siento no hay lugares"
+Generar un procedimiento que se llame `comprar_boleto`, que reciba como argumentos el numero de boletos a comprar.
+En la logica del procedimiento, deberá descontar de los asientos, el numero de boletos pasados como argumento (sobre la tabla avion). Si la diferencia es menor que cero debe lanzarse una excepcion que diga "Lo siento no hay lugares".
+
+<PRE>
+<CODE>
+create or replace PROCEDURE COMPRAR_BOLETO(
+MY_ID_AVION IN INTEGER,MY_ID_AEROLINEA IN INTEGER,
+MY_ASIENTOS OUT INTEGER)
+AS
+DECLARE
+ASIENTO_ACTUALES INTEGER;
+BEGIN 
+SELECT ASIENTO INTO ASIENTO_ACTUALES FROM AVION WHERE ID_AVION=MY_ID_AVION;
+UPDATE AVION set ASIENTO=ASIENTO_ACTUALES;
+IF MY_ASIENTO > 200 THEN
+RAISE_APPLICATION_ERROR(-20001, 'LO SIENTO NO HAY MAS DE 200 LUGARES');
+END IF;
+SELECT SEC_AVION.NEXTVAL INTO MY_ID_AVION FROM DUAL;
+INSERT INTO AVION VALUES(MY_ID_AVION, MY_ID_AEROLINEA,
+MY_ASIENTOS);
+END;
+/
+
+</PRE>
+</CODE>
