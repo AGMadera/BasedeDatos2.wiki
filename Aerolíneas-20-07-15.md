@@ -1,4 +1,5 @@
-Ejercicio: Crear una vista donde se muestra el nombre de la aerolínea, los aviones que tiene y los asientos de los aviones.
+Ejercicio #1: 
+Crear una vista donde se muestra el nombre de la aerolínea, los aviones que tiene y los asientos de los aviones.
 <pre>
 </code>
 CREATE TABLE AEROLINEA (ID_AEROLINEA INTEGER,
@@ -29,8 +30,6 @@ SELECT SEC_AEROLINEA.NEXTVAL INTO MY_ID_AEROLINEA FROM DUAL;
 INSERT INTO AEROLINEA VALUES(MY_ID_AEROLINEA, MY_NOMBRE);
 END;
 /
-
-
 
 create or replace PROCEDURE GUARDAR_AVION(
 MY_ID_AVION OUT INTEGER,MY_ID_AEROLINEA IN INTEGER,
@@ -117,4 +116,25 @@ END;
 </code>
 
 Ejercicio #2:
-En la tabla AVION en el ejercicio inicial indicamos que todos los aviones deben tener 200 asientos. Modificar el procediemiento para guardar_avion, de tal manera que impida guardar un avion que tenga mas de 200 asientos
+En la tabla AVION en el ejercicio inicial indicamos que todos los aviones deben tener 200 asientos. Modificar el procediemiento para guardar_avion, de tal manera que impida guardar un avion que tenga mas de 200 asientos.
+<PRE>
+<CODE>
+create or replace PROCEDURE GUARDAR_AVION(
+MY_ID_AVION OUT INTEGER,MY_ID_AEROLINEA IN INTEGER,
+  MY_ASIENTOS IN INTEGER)
+AS
+BEGIN 
+IF my_asientos > 200 THEN
+RAISE_APPLICATION_ERROR(-20001, 'LO SIENTO NO HAY MAS DE 200 LUGARES');
+END IF;
+SELECT SEC_AVION.NEXTVAL INTO MY_ID_AVION FROM DUAL;
+INSERT INTO AVION VALUES(MY_ID_AVION, MY_ID_AEROLINEA,
+MY_ASIENTOS);
+END;
+/
+</PRE>
+</CODE>
+
+Ejercicio #3:
+Generar un procedimiento que se llame <pre><code>comprar boleto</pre></code>, que reciba como argumentos el numero de boletos a comprar.
+En la logica del procedimiento, deberá descontar de los asientos, el numero de boletos pasados como argumento (sobre la tabla avion). Si la diferencia es menor que cero debe lanzarse una excepcion que diga "Lo siento no hay lugares"
