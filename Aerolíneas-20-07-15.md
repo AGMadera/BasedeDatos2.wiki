@@ -119,3 +119,6 @@ END;
 
 </pre>
 </code>
+
+Ejercicio #2:
+En la tabla AVION en el ejercicio inicial indicamos que todos los aviones deben tener 200 asientos. Modificar el procediemiento para guardar_avion, de tal manera que impida guardar un avion que tenga mas de 200 asientos
