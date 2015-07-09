@@ -3,5 +3,21 @@ Problema: Se desea realizar un backup en un sistema de base de datos en ORACLE. 
 
 Se deberá aplicar la siguiente regla:
  
-Al insertar un usuario cuya edad sea menor de 18 años se debera ademas guardar en la tabla MENORES.
-Si es mayor o igual a 18, debera guardarse ademas en la tabla MAYORES. 
+Al insertar un usuario cuya edad sea menor de 18 años se deberá ademas guardar en la tabla MENORES.
+Si es mayor o igual a 18, deberá guardarse ademas en la tabla MAYORES. 
+
+<pre>
+<code>
+CREATE TABLE USUARIOS_XXX(
+NOMBRE VARCHAR2(120),
+EDAD INTEGER);
+
+CREATE TABLE XXX_MAYORES(
+NOMBRE VARCHAR2(120),
+EDAD INTEGER);
+
+CREATE TABLE XXX_MENORES(
+NOMBRE VARCHAR2(120),
+EDAD INTEGER);
+</pre>
+</code>
