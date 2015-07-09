@@ -31,5 +31,6 @@ INSERT INTO XXX_MAYORES VALUES (:NEW.NOMBRE, :NEW.EDAD);
 END IF;
 END;
 /
+
 </pre>
 </code>
