@@ -22,8 +22,7 @@ EDAD INTEGER);
 </pre>
 </code>
 
-<pre>
-<code>
+
 CREATE OR REPLACE TRIGGER RESPALDO_XXX AFTER INSERT ON USUARIO_XXX
 FOR EACH ROW
 BEGIN
@@ -35,5 +34,3 @@ END IF;
 END;
 /
 
-</pre>
-</code>
